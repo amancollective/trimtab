@@ -1,0 +1,35 @@
+{
+  "name": "trimtab",
+  "version": "1.0.0",
+  "description": "A media buyer that checks your Meta and Google ad campaigns every day. Trimtab moves budget toward what works, pauses tired ads and cuts waste, inside spend caps you set, and explains every change. Changes that add spend always wait for your yes, and every change can be undone. You host it.",
+  "type": "module",
+  "license": "AGPL-3.0-only",
+  "private": true,
+  "author": "Aman Dudeja (https://amandudeja.com)",
+  "homepage": "https://github.com/amancollective/trimtab",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/amancollective/trimtab.git"
+  },
+  "bugs": {
+    "url": "https://github.com/amancollective/trimtab/issues"
+  },
+  "keywords": [
+    "meta-ads",
+    "google-ads",
+    "ppc",
+    "media-buying",
+    "ad-budgets",
+    "marketing-automation",
+    "self-hosted"
+  ],
+  "engines": {
+    "node": ">=22"
+  },
+  "scripts": {
+    "dev": "node --watch server.mjs",
+    "start": "node server.mjs",
+    "build": "node scripts/build.mjs",
+    "test": "node --test \"test/*.test.js\""
+  }
+}

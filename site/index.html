@@ -1,0 +1,53 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Trimtab: a media buyer that checks your ads every day</title>
+  <meta name="description" content="Trimtab checks your Meta and Google ad campaigns every day, moves budget toward what works, pauses tired ads and cuts waste, inside spend caps you set. Every change is explained and can be undone. Free, open source, and you host it.">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; img-src 'self' data:; style-src 'self'; font-src 'self'; script-src 'none'; base-uri 'none'; form-action 'none'">
+  <meta name="theme-color" content="#0A1E3C">
+  <link rel="icon" href="favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="docs.css">
+</head>
+<body>
+  <header class="top">
+    <img src="logo.svg" alt="Trimtab" width="160" height="48">
+    <nav><a href="app/">Try the demo</a><a href="https://github.com/amancollective/trimtab#install-it">Install</a><a href="https://github.com/amancollective/trimtab">GitHub</a></nav>
+  </header>
+  <main>
+    <section class="hero">
+      <h1>A media buyer that checks your ads every day. <em>And explains every move.</em></h1>
+      <p>When you only look on Sunday night, you pay for six days of drift: tired ads, creeping costs, one ad set quietly eating the budget. Trimtab looks every morning, makes the small fixes inside limits you set, and asks you about the big ones.</p>
+      <p class="cta"><a class="btn primary" href="app/">Try the demo</a><a class="btn" href="https://github.com/amancollective/trimtab#install-it">Install it</a></p>
+      <img class="shot" src="example.png" alt="Trimtab's Today page: a change waiting for approval, to raise the Retargeting budget from $90 to $113, and today's note for a Meta account: $42 a day moved from Winter sale to Lookalike 2%, a tired ad paused, and a wasteful ad set halved.">
+    </section>
+    <section class="card">
+      <h2>What it does</h2>
+      <ul class="feats">
+        <li><b>Moves budget</b>From what costs too much to what's cheap and running out of budget. One move a day, with the reason.</li>
+        <li><b>Pauses tired ads</b>Seen too many times and clicked much less than before. It keeps at least one ad running, and says when you need fresh creative.</li>
+        <li><b>Asks about big changes</b>Anything that adds spend, or is bigger than you say, waits for your yes. Nothing goes past your daily cap.</li>
+        <li><b>Undoes anything</b>Every change is in a plain-English log, and every one it made can be put back with one press.</li>
+      </ul>
+    </section>
+    <section class="card">
+      <h2>How it works</h2>
+      <ol class="flow">
+        <li><b>Run Trimtab</b> on your own server, with Docker or on Render.</li>
+        <li><b>Connect your ad accounts.</b> A Meta system user token, and Google Ads with your own developer token.</li>
+        <li><b>Set the rules.</b> Your target cost per result, a daily spend cap, and which changes need your yes. Then read one short note a day.</li>
+      </ol>
+<pre>docker run -d -p 8080:8080 -v trimtab-data:/data \
+  -e TRIMTAB_PASSWORD='choose-a-long-password' \
+  -e TRIMTAB_PUBLIC_URL='https://ads.yourcompany.com' \
+  trimtab</pre>
+    </section>
+    <section class="card">
+      <h2>Want help?</h2>
+      <p>Trimtab is made by Aman Dudeja. To get it set up on your ad accounts, or rules that fit how you buy media, get in touch at <a href="https://amandudeja.com">amandudeja.com</a>.</p>
+    </section>
+  </main>
+  <footer class="foot">Trimtab is open source under the GNU AGPL, version 3. The demo's brand, campaigns and numbers are made up. Meta and Google Ads are trademarks of their owners; Trimtab isn't made by them or connected with them.</footer>
+</body>
+</html>

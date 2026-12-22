@@ -1,0 +1,36 @@
+name: Something's broken
+description: Trimtab isn't doing what it should.
+labels: [bug]
+body:
+  - type: textarea
+    id: what
+    attributes:
+      label: What happened?
+      description: What did you do, what did you expect, and what did you see instead?
+    validations:
+      required: true
+  - type: dropdown
+    id: where
+    attributes:
+      label: Where?
+      options:
+        - Meta ads
+        - Google Ads
+        - The rules
+        - Approvals and undo
+        - The spend cap
+        - The daily note
+        - The dashboard
+        - Running the server
+    validations:
+      required: true
+  - type: textarea
+    id: example
+    attributes:
+      label: What happened
+      description: Say which platform, and paste the change and its reason from the change log (you can change names and amounts). Never paste a token or developer token. Remove anything private first.
+  - type: input
+    id: setup
+    attributes:
+      label: Browser, device or system
+      placeholder: e.g. Docker on a VPS, Meta and Google Ads
