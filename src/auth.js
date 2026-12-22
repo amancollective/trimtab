@@ -1,5 +1,5 @@
 // Passwords and sign-in sessions.
-// You sign in to the dashboard with CHARM_PASSWORD. Sessions are signed cookies;
+// You sign in to the dashboard with TRIMTAB_PASSWORD. Sessions are signed cookies;
 // nothing else is stored.
 import crypto from 'node:crypto';
 import fs from 'node:fs';
